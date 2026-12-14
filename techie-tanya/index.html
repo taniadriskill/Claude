@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techie Tanya – Amazon Page Draft</title>
+<meta name="claude:search" content="A draft Amazon Associates storefront page for the creator Techie Tanya, with a bio, tagline options, and eight themed product idea lists for educators and course creators. Each section has a Copy button so the text can be pasted into Amazon. Colorful, card-based layout; also called a creator storefront or influencer page mockup.">
+<style>
+:root{--ink:#1d1b3a;--violet:#5b3df5;--teal:#10b8a6;--sun:#ffb43a;--bg:#f6f4ff;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.note{background:#fff7e0;border-bottom:2px solid var(--sun);padding:12px 0;font-size:.92rem}
+header.hero{background:linear-gradient(135deg,var(--violet),#8a5cff 60%,var(--teal));color:#fff;padding:56px 0 48px}
+.hero .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.avatar{width:140px;height:140px;border-radius:50%;background:#fff3;border:4px solid #fff;display:grid;place-items:center;font-size:3.4rem;flex:none}
+.hero h1{margin:0 0 6px;font-size:2.4rem;line-height:1.1}
+.hero p{margin:6px 0;max-width:560px;font-size:1.08rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{background:#ffffff26;border:1px solid #ffffff55;padding:4px 12px;border-radius:99px;font-size:.85rem}
+h2{font-size:1.5rem;margin:40px 0 4px}
+.sub{margin:0 0 16px;color:#555}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 2px 10px #5b3df51a;display:flex;flex-direction:column;gap:8px}
+.card .emoji{font-size:2rem}
+.card h3{margin:0;font-size:1.12rem}
+.card p{margin:0;font-size:.95rem}
+.card ul{margin:4px 0 0;padding-left:18px;font-size:.9rem;color:#444}
+.tag{font-size:.75rem;font-weight:700;color:var(--violet);text-transform:uppercase;letter-spacing:.04em}
+button{font:inherit;font-size:.85rem;border:0;background:var(--violet);color:#fff;border-radius:8px;padding:7px 14px;cursor:pointer;align-self:flex-start;margin-top:auto}
+button:hover{background:#4529d6}
+.copybox{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 2px 10px #5b3df51a;white-space:pre-wrap}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row .card{flex:1 1 220px}
+footer{margin:48px 0;text-align:center;font-size:.85rem;color:#555}
+</style>
+</head>
+<body>
+<div class="note"><div class="wrap"><b>Draft.</b> I couldn't load your YouTube channel, so this is built from what I know about your work (e-learning, course creation, video, tech for educators). Tell me what's off and I'll swap it. Product lists name <i>types</i> of products, not specific items, so you pick the actual Amazon listings.</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="avatar" aria-hidden="true">💡</div>
+  <div>
+    <h1>Techie Tanya</h1>
+    <p id="tag1">Tech that makes teaching easier, and learning way more fun.</p>
+    <p>Gear, gadgets and desk-setup picks I actually use to build courses, record videos and keep my classroom-to-computer life running.</p>
+    <div class="chips"><span class="chip">🎓 Educators</span><span class="chip">🎬 Video &amp; course creators</span><span class="chip">🖥️ Home-office tech</span></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+<h2>Tagline options</h2>
+<p class="sub">Pick one for the top of your page.</p>
+<div class="row">
+  <div class="card"><p>Tech that makes teaching easier, and learning way more fun.</p><button data-copy="Tech that makes teaching easier, and learning way more fun.">Copy</button></div>
+  <div class="card"><p>Teacher-tested tech for creators who teach.</p><button data-copy="Teacher-tested tech for creators who teach.">Copy</button></div>
+  <div class="card"><p>Build better lessons. Look and sound great doing it.</p><button data-copy="Build better lessons. Look and sound great doing it.">Copy</button></div>
+</div>
+
+<h2>About me (bio)</h2>
+<p class="sub">Short version for the bio field; edit the bracketed parts.</p>
+<div class="copybox" id="bio">Hi, I'm Tanya, aka Techie Tanya! I make videos on Innovations for Education about [e-learning, course building and the tech that makes teaching easier]. Everything here is gear I use or would happily recommend to a friend: microphones, cameras, lighting, desk setups and classroom tech for educators and creators. Found something useful? Tell me in the comments on YouTube!</div>
+<p><button data-copyid="bio">Copy bio</button></p>
+
+<h2>Idea lists (your "pins")</h2>
+<p class="sub">Each card is one list. Use the title and description in Amazon, then add 6–12 products from the suggested categories.</p>
+<div class="grid" id="lists"></div>
+
+<h2>Featured videos</h2>
+<p class="sub">Pin your 3 strongest videos at the top. Match each to the list it fits.</p>
+<div class="row">
+  <div class="card"><span class="tag">Video 1</span><p>A tutorial on building or recording a course → pair with <b>Studio Setup</b></p></div>
+  <div class="card"><span class="tag">Video 2</span><p>A tools or software walkthrough → pair with <b>Desk &amp; Ergonomics</b></p></div>
+  <div class="card"><span class="tag">Video 3</span><p>A teacher-tech tips video → pair with <b>Teacher Tech Essentials</b></p></div>
+</div>
+
+<h2>Required disclosure</h2>
+<div class="copybox" id="disc">As an Amazon Associate I earn from qualifying purchases.</div>
+<p><button data-copyid="disc">Copy disclosure</button></p>
+</main>
+<footer>Draft preview for Techie Tanya · Innovations for Education</footer>
+
+<script>
+var lists=[
+["🎙️","Studio Setup for Course Creators","Sound great without a studio budget. The gear behind clear, professional narration.",["USB or XLR microphone","Boom arm and shock mount","Pop filter and foam panels","Closed-back headphones"]],
+["🎬","Video Gear That Looks Pro","Easy upgrades that make your lessons and tutorials look sharp on camera.",["Webcam or mirrorless starter camera","LED key light or ring light","Tripod and phone mount","Backdrop and cable ties"]],
+["🖥️","Desk &amp; Ergonomics","A comfortable workspace for long editing and course-building days.",["External monitor","Ergonomic keyboard and mouse","Laptop stand","Footrest and desk mat"]],
+["✍️","Tablets &amp; Stylus Picks","For handwritten notes, whiteboard-style lessons and visual teaching.",["Tablet with stylus","Drawing tablet","Screen protector (paper feel)","Stand and case"]],
+["🍎","Teacher Tech Essentials","Classroom helpers I'd put on any teacher's list.",["Wireless presentation clicker","Document camera","Portable speaker","Label maker and organizers"]],
+["💾","Storage, Hubs &amp; Backup","Keep big video files safe and your ports sorted.",["External SSD","USB-C hub","Surge protector","SD cards and card reader"]],
+["🎧","Focus &amp; Productivity","Quiet, organized and on schedule while you create.",["Noise-cancelling headphones","Visual timer","Planner and desk whiteboard","Cable management kit"]],
+["🎁","Gift Guide for Educators","Tech gifts teachers will actually use, mostly under $50.",["Wireless earbuds","Insulated tumbler","Smart plug or desk lamp","Gift card holder and thank-you notes"]]
+];
+var el=document.getElementById('lists');
+lists.forEach(function(l){
+  var d=document.createElement('div');d.className='card';
+  d.innerHTML='<div class="emoji">'+l[0]+'</div><h3>'+l[1]+'</h3><p>'+l[2]+'</p><ul>'+l[3].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';
+  var b=document.createElement('button');b.textContent='Copy title + description';
+  var t=(l[1]+'\n'+l[2]).replace(/&amp;/g,'&');
+  b.setAttribute('data-copy',t);d.appendChild(b);el.appendChild(d);
+});
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  var t=b.getAttribute('data-copy');
+  if(!t&&b.getAttribute('data-copyid'))t=document.getElementById(b.getAttribute('data-copyid')).textContent;
+  if(!t)return;
+  var old=b.textContent;
+  try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied!'},function(){b.textContent='Select & copy manually'})}catch(x){b.textContent='Select & copy manually'}
+  setTimeout(function(){b.textContent=old},1500);
+});
+</script>
+</body>
+</html>
